@@ -46,7 +46,7 @@ def grade_range(grades_list):
         return 0
     highest_value = max(grades_list)
     lowest_value = min(grades_list)
-    return highest_value + lowest_value
+    return highest_value - lowest_value
 
 def value_grade(grade):
     if grade >= 0:
